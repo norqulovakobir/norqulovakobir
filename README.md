@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Akobir: AI Engineer, AI Security Engineer" />
+<img src="./assets/header.svg" width="100%" alt="Akobir: AI Engineer, AI Security Engineer, Security Engineer, Software Engineer" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=760&lines=AI+Engineer;AI+Security+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist;Software+Engineer" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=000000&center=true&vCenter=true&width=760&lines=AI+Engineer;AI+Security+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist;Software+Engineer" alt="AI Engineer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=760&lines=AI+Engineer;AI+Security+Engineer;Security+Engineer;Software+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=000000&center=true&vCenter=true&width=760&lines=AI+Engineer;AI+Security+Engineer;Security+Engineer;Software+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist" alt="AI Engineer" />
 </picture>
 
 <br/><br/>

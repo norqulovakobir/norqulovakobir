@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Akobir: AI Engineer, AI Security Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Akobir: AI Engineer, AI Security Engineer, Security Engineer, Software Engineer">
 <path fill="#000000" d="M0,0 H1200 V205 C1000,250 800,175 600,212 C400,250 200,182 0,222 Z">
 <animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="M0,0 H1200 V205 C1000,250 800,175 600,212 C400,250 200,182 0,222 Z;M0,0 H1200 V222 C1000,182 800,248 600,206 C400,172 200,246 0,202 Z;M0,0 H1200 V205 C1000,250 800,175 600,212 C400,250 200,182 0,222 Z"/>
 </path>
 <g text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#FFFFFF">
 <text x="600" y="112" font-size="88" font-weight="700" letter-spacing="1" opacity="0">Akobir<animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/></text>
-<text x="600" y="160" font-size="25" font-weight="600" opacity="0">AI Engineer<tspan fill="#8B949E" dx="12">·</tspan><tspan dx="12">AI Security Engineer</tspan><animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="1.2s" fill="freeze"/></text>
+<text x="600" y="158" font-size="22" font-weight="600" opacity="0">AI Engineer<tspan fill="#8B949E" dx="11">·</tspan><tspan dx="11">AI Security Engineer</tspan><tspan fill="#8B949E" dx="11">·</tspan><tspan dx="11">Security Engineer</tspan><tspan fill="#8B949E" dx="11">·</tspan><tspan dx="11">Software Engineer</tspan><animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="1.2s" fill="freeze"/></text>
 </g>
 </svg>
