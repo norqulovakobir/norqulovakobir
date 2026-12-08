@@ -21,6 +21,8 @@
 
 <img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" height="48" /> <img src="./assets/icons/huggingface.svg" height="48" alt="Hugging Face" /> <img src="https://skillicons.dev/icons?i=fastapi,docker,js,ts,nodejs,express&theme=dark" height="48" />
 <br/><br/>
+<img src="https://skillicons.dev/icons?i=linux,kali,bash&theme=dark" height="48" /> <img src="./assets/icons/burpsuite.svg" height="48" alt="Burp Suite" /> <img src="./assets/icons/metasploit.svg" height="48" alt="Metasploit" /> <img src="./assets/icons/wireshark.svg" height="48" alt="Wireshark" />
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,flutter,dart,firebase,cloudflare,git,github&theme=dark" height="48" />
 
 </div>
