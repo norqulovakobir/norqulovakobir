@@ -15,14 +15,15 @@
 
 <br/>
 
-## About me
+## Languages and tools
 
-<p><img src="./assets/icons/brain-circuit.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>AI Engineer</b> — main focus: ML, LLM <b>pretraining</b> and <b>fine-tuning</b></p>
-<p><img src="./assets/icons/building.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>CEO</b> of an AI company</p>
-<p><img src="./assets/icons/cpu.svg" width="30" align="absmiddle" />&nbsp;&nbsp;Training, tuning and shipping models to production</p>
-<p><img src="./assets/icons/shield-check.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Pentester</b> and cybersecurity specialist</p>
-<p><img src="./assets/icons/code-xml.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Software Engineer</b> — web, mobile apps and bots</p>
-<p><img src="./assets/icons/map-pin.svg" width="30" align="absmiddle" />&nbsp;&nbsp;Uzbekistan</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" height="48" /> <img src="./assets/icons/huggingface.svg" height="48" alt="Hugging Face" /> <img src="https://skillicons.dev/icons?i=fastapi,docker,js,ts,nodejs,express&theme=dark" height="48" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,flutter,dart,firebase,cloudflare,git,github&theme=dark" height="48" />
+
+</div>
 
 <br/>
 
@@ -32,14 +33,10 @@
 
 <br/>
 
-## Languages and tools
+## About me
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" height="48" /> <img src="./assets/icons/huggingface.svg" height="48" alt="Hugging Face" /> <img src="https://skillicons.dev/icons?i=fastapi,docker,js,ts,nodejs,express&theme=dark" height="48" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,flutter,dart,firebase,cloudflare,git,github&theme=dark" height="48" />
-
+<img src="./assets/about.svg" width="100%" alt="AI Engineer: ML, LLM pretraining and fine-tuning. AI Security Engineer: pentester and cybersecurity specialist. CEO of Black Rose, an AI company. Training, tuning and shipping models to production. Software Engineer: web, mobile apps and bots. Uzbekistan." />
 </div>
 
 <br/>
