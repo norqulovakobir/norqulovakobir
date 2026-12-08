@@ -17,14 +17,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#000000&color_dots=#ebedf0,#b1b5ba,#7d8288,#3d4147,#000000
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#ffffff&color_dots=#161b22,#3d4147,#7d8288,#b1b5ba,#ffffff
-
       - name: Generate contribution line graph
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
