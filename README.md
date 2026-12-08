@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Akobir: AI Engineer, AI Security Engineer, Research Engineer, Security Engineer, Software Engineer" />
+<img src="./assets/header.svg" width="100%" alt="Akobir: AI Engineer, AI Security Engineer" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=760&lines=AI+Engineer;AI+Security+Engineer;Research+Engineer;Security+Engineer;Software+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist" />
