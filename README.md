@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Akobir&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Automation%20Developer&descAlignY=58&descSize=22" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Akobir&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=58&descSize=22" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Salom%2C+men+Akobirman+%F0%9F%91%8B;AI+agentlar+va+Telegram+botlar+yasayman+%F0%9F%A4%96;Marketing+avtomatizatsiyasi+%F0%9F%9A%80;Python+%7C+JavaScript+%7C+Claude+API" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Salom%2C+men+Akobirman+%F0%9F%91%8B;Web%2C+mobil+ilovalar+va+Telegram+botlar+yasayman+%F0%9F%9A%80;React+%7C+TypeScript+%7C+Flutter+%7C+Node.js" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,11 +19,11 @@
 
 <img align="right" width="320" src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/GIFs/coding.gif" onerror="this.style.display='none'" />
 
-- 🤖 **AI agentlar** va **Telegram botlar** ishlab chiqaman
-- 📈 Marketing jarayonlarini avtomatlashtiraman (Meta Ads, Google Ads)
-- 🧠 Claude API va LLM'lar bilan ishlayman
+- 🌐 **React + TypeScript** bilan web ilovalar yasayman
+- 📱 **Flutter** bilan mobil ilovalar ishlab chiqaman
+- 🤖 **Node.js** da Telegram botlar yozaman
+- 🎙️ **Python / FastAPI** da nutq (speech) servislari bilan ishlayman
 - 🌍 O'zbekiston 🇺🇿
-- ⚡ Shior: *"Qo'lda qilinadigan ishni — bot qilsin"*
 
 <br clear="right"/>
 
@@ -33,9 +33,9 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,fastapi,html,css,tailwind,react&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,vite,tailwind,html,css,nodejs,express&theme=dark" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,docker,nginx,linux,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,python,fastapi,docker,cloudflare,git,github&theme=dark" />
 
 </div>
 
