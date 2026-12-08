@@ -1,20 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00D9FF,50:7C3AED,100:F0203F&height=260&text=Akobir&fontSize=90&fontColor=ffffff&animation=twinkling&desc=AI%20Engineer&descSize=30&descAlignY=78&stroke=00D9FF&strokeWidth=1" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1F1F1F&height=220&section=header&text=Akobir&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer&descAlignY=58&descSize=22" width="100%" />
 
-<h1>
-  Salom
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="👋" width="38" height="38" />
-</h1>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=760&lines=AI+Engineer+%F0%9F%A7%A0;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist+%F0%9F%94%90;Software+Engineer+%F0%9F%92%BB" alt="Typing SVG" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=760&lines=AI+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist;Software+Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=000000&center=true&vCenter=true&width=760&lines=AI+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist;Software+Engineer" alt="AI Engineer" />
+</picture>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=norqulovakobir&label=Profil+ko'rishlar&color=00d9ff&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/norqulovakobir?label=Followers&style=for-the-badge&color=7c3aed" />
+<img src="https://komarev.com/ghpvc/?username=norqulovakobir&label=Profil+ko'rishlar&color=000000&style=flat-square" />
+<img src="https://img.shields.io/github/followers/norqulovakobir?label=Followers&style=flat-square&color=000000&labelColor=30363d" />
 
 <br/><br/>
 
@@ -22,42 +18,25 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="🤖" width="32" height="32" /> Men haqimda
-
-- 🧠 **AI Engineer** — asosiy yo'nalishim: kuchli **ML**, LLM **pretraining** va **fine-tuning**
-- 🔬 Modellarni noldan o'qitish, sozlash va production'ga olib chiqish
-- 🔐 **Pentester** va **kiberxavfsizlik mutaxassisi**
-- 💻 **Software Engineer** — web, mobil ilovalar va botlar
-- 🌍 O'zbekiston 🇺🇿
-
-<div align="center">
-
-<img src="./assets/terminal.svg" width="100%" alt="Terminal animatsiyasi" />
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🎯 Yo'nalishlar
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Machine%20Learning-00D9FF?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Deep%20Learning-00D9FF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLM%20Pretraining-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Fine--tuning-7C3AED?style=for-the-badge" />
 <br/>
-<img src="https://img.shields.io/badge/Penetration%20Testing-F0203F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Cyber%20Security-F0203F?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Software%20Engineering-3FB950?style=for-the-badge" />
 
+## Men haqimda
+
+<p><img src="./assets/icons/brain-circuit.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>AI Engineer</b> — asosiy yo'nalishim: ML, LLM <b>pretraining</b> va <b>fine-tuning</b></p>
+<p><img src="./assets/icons/cpu.svg" width="30" align="absmiddle" />&nbsp;&nbsp;Modellarni o'qitish, sozlash va production'ga olib chiqish</p>
+<p><img src="./assets/icons/shield-check.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Pentester</b> va kiberxavfsizlik mutaxassisi</p>
+<p><img src="./assets/icons/code-xml.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Software Engineer</b> — web, mobil ilovalar va botlar</p>
+<p><img src="./assets/icons/map-pin.svg" width="30" align="absmiddle" />&nbsp;&nbsp;O'zbekiston</p>
+
+<br/>
+
+<div align="center">
+<img src="./assets/terminal.svg" width="100%" alt="Terminal animatsiyasi" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<br/>
 
-## 🛠️ Tillar va vositalar
+## Tillar va vositalar
 
 <div align="center">
 
@@ -67,32 +46,26 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<br/>
 
-## 📊 GitHub statistika
+## GitHub statistika
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=norqulovakobir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C3AED" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=norqulovakobir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=norqulovakobir&show_icons=true&bg_color=000000&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF&border_color=30363D" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=norqulovakobir&layout=compact&bg_color=000000&title_color=FFFFFF&text_color=C9D1D9&border_color=30363D" />
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=norqulovakobir&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=7C3AED&currStreakLabel=00D9FF" />
+<img src="https://streak-stats.demolab.com?user=norqulovakobir&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=norqulovakobir&bg_color=0D1117&color=00D9FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=norqulovakobir&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=norqulovakobir&bg_color=000000&color=FFFFFF&line=FFFFFF&point=8B949E&area=true&hide_border=true" width="100%" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🐍 Contribution snake
+<br/>
 
 <div align="center">
   <picture>
@@ -101,17 +74,15 @@
   </picture>
 </div>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="🚀" width="32" height="32" /> Bog'lanish
+<br/>
+
+## Bog'lanish
 
 <div align="center">
 
-<a href="https://t.me/founderceoo"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="mailto:akobirnorqulov104@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Train.+Fine-tune.+Secure.+Ship.;Hamkorlik+uchun+yozing+%F0%9F%A4%9D" alt="Typing SVG" />
+<a href="https://t.me/founderceoo"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="mailto:akobirnorqulov104@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7C3AED,100:F0203F&height=140&section=footer&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1F1F1F&height=120&section=footer" width="100%" />
