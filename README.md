@@ -18,6 +18,7 @@
 ## About me
 
 <p><img src="./assets/icons/brain-circuit.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>AI Engineer</b> — main focus: ML, LLM <b>pretraining</b> and <b>fine-tuning</b></p>
+<p><img src="./assets/icons/building.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>CEO</b> of an AI company</p>
 <p><img src="./assets/icons/cpu.svg" width="30" align="absmiddle" />&nbsp;&nbsp;Training, tuning and shipping models to production</p>
 <p><img src="./assets/icons/shield-check.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Pentester</b> and cybersecurity specialist</p>
 <p><img src="./assets/icons/code-xml.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Software Engineer</b> — web, mobile apps and bots</p>
@@ -26,7 +27,7 @@
 <br/>
 
 <div align="center">
-<img src="./assets/terminal.svg" width="100%" alt="Animated terminal" />
+<img src="./assets/training.svg" width="100%" alt="Animated training loss curves" />
 </div>
 
 <br/>
@@ -35,9 +36,9 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,docker,js,ts,nodejs,express,react,vite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" height="48" /> <img src="./assets/icons/huggingface.svg" height="48" alt="Hugging Face" /> <img src="https://skillicons.dev/icons?i=fastapi,docker,js,ts,nodejs,express&theme=dark" height="48" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=tailwind,html,css,flutter,dart,firebase,cloudflare,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,flutter,dart,firebase,cloudflare,git,github&theme=dark" height="48" />
 
 </div>
 
@@ -47,7 +48,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=norqulovakobir&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" />
+<img src="https://raw.githubusercontent.com/norqulovakobir/norqulovakobir/output/contributions.svg" width="100%" alt="Weekly contributions line graph" />
 
 </div>
 
