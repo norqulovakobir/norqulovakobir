@@ -7,36 +7,31 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=000000&center=true&vCenter=true&width=760&lines=AI+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist;Software+Engineer" alt="AI Engineer" />
 </picture>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=norqulovakobir&label=Profil+ko'rishlar&color=000000&style=flat-square" />
-<img src="https://img.shields.io/github/followers/norqulovakobir?label=Followers&style=flat-square&color=000000&labelColor=30363d" />
-
 <br/><br/>
 
-<img src="./assets/neural.svg" width="100%" alt="Neyron tarmoq animatsiyasi" />
+<img src="./assets/neural.svg" width="100%" alt="Animated neural network" />
 
 </div>
 
 <br/>
 
-## Men haqimda
+## About me
 
-<p><img src="./assets/icons/brain-circuit.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>AI Engineer</b> — asosiy yo'nalishim: ML, LLM <b>pretraining</b> va <b>fine-tuning</b></p>
-<p><img src="./assets/icons/cpu.svg" width="30" align="absmiddle" />&nbsp;&nbsp;Modellarni o'qitish, sozlash va production'ga olib chiqish</p>
-<p><img src="./assets/icons/shield-check.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Pentester</b> va kiberxavfsizlik mutaxassisi</p>
-<p><img src="./assets/icons/code-xml.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Software Engineer</b> — web, mobil ilovalar va botlar</p>
-<p><img src="./assets/icons/map-pin.svg" width="30" align="absmiddle" />&nbsp;&nbsp;O'zbekiston</p>
+<p><img src="./assets/icons/brain-circuit.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>AI Engineer</b> — main focus: ML, LLM <b>pretraining</b> and <b>fine-tuning</b></p>
+<p><img src="./assets/icons/cpu.svg" width="30" align="absmiddle" />&nbsp;&nbsp;Training, tuning and shipping models to production</p>
+<p><img src="./assets/icons/shield-check.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Pentester</b> and cybersecurity specialist</p>
+<p><img src="./assets/icons/code-xml.svg" width="30" align="absmiddle" />&nbsp;&nbsp;<b>Software Engineer</b> — web, mobile apps and bots</p>
+<p><img src="./assets/icons/map-pin.svg" width="30" align="absmiddle" />&nbsp;&nbsp;Uzbekistan</p>
 
 <br/>
 
 <div align="center">
-<img src="./assets/terminal.svg" width="100%" alt="Terminal animatsiyasi" />
+<img src="./assets/terminal.svg" width="100%" alt="Animated terminal" />
 </div>
 
 <br/>
 
-## Tillar va vositalar
+## Languages and tools
 
 <div align="center">
 
@@ -48,7 +43,7 @@
 
 <br/>
 
-## GitHub statistika
+## GitHub stats
 
 <div align="center">
 
@@ -67,7 +62,7 @@
 
 <br/>
 
-## Bog'lanish
+## Contact
 
 <div align="center">
 
