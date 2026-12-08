@@ -36,7 +36,7 @@
 ## About me
 
 <div align="center">
-<img src="./assets/about.svg" width="100%" alt="AI Engineer: ML, LLM pretraining and fine-tuning. AI Security Engineer: pentester and cybersecurity specialist. CEO of Black Rose, an AI company. Training, tuning and shipping models to production. Software Engineer: web, mobile apps and bots. Uzbekistan." />
+<img src="./assets/about.svg" width="100%" alt="AI Engineer: ML, LLM pretraining and fine-tuning. AI Security Engineer: pentester and cybersecurity specialist. Research Engineer: ML research and experiments. CEO of Black Rose, an AI company. Training, tuning and shipping models to production. Software Engineer: web, mobile apps and bots. Uzbekistan." />
 </div>
 
 <br/>
