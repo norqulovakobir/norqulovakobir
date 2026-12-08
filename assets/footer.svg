@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="">
+<path fill="#000000" d="M0,120 H1200 V52 C1000,10 800,82 600,46 C400,10 200,76 0,38 Z">
+<animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" values="M0,120 H1200 V52 C1000,10 800,82 600,46 C400,10 200,76 0,38 Z;M0,120 H1200 V36 C1000,76 800,12 600,52 C400,84 200,14 0,56 Z;M0,120 H1200 V52 C1000,10 800,82 600,46 C400,10 200,76 0,38 Z"/>
+</path>
+</svg>

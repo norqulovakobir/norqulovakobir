@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1F1F1F&height=220&section=header&text=Akobir&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer&descAlignY=58&descSize=22" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="Akobir: AI Engineer, AI Security Engineer" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=760&lines=AI+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist;Software+Engineer" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=000000&center=true&vCenter=true&width=760&lines=AI+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist;Software+Engineer" alt="AI Engineer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=760&lines=AI+Engineer;AI+Security+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist;Software+Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=000000&center=true&vCenter=true&width=760&lines=AI+Engineer;AI+Security+Engineer;LLM+Pretraining+%26+Fine-tuning;Machine+Learning+%7C+Deep+Learning;Pentester+%7C+Security+Specialist;Software+Engineer" alt="AI Engineer" />
 </picture>
 
 <br/><br/>
@@ -72,4 +72,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1F1F1F&height=120&section=footer" width="100%" />
+<img src="./assets/footer.svg" width="100%" alt="" />
